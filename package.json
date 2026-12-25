@@ -1,17 +1,13 @@
 {
   "name": "webauthn_components",
-  "version": "0.11.0",
-  "main": "./priv/static/main.js",
+  "version": "0.11.3",
+  "main": "./priv/static/webauthn_hooks.js",
   "repository": {},
   "files": [
     "README.md",
     "LICENSE",
     "package.json",
-    "priv/static/utils.js",
-    "priv/static/client_capabilities_hook.js",
-    "priv/static/token_hook.js",
-    "priv/static/registration_hook.js",
-    "priv/static/authentication_hook.js"
+    "priv/static/webauthn_hooks.js"
   ],
   "devDependencies": {
     "prettier": "3.5.3"
