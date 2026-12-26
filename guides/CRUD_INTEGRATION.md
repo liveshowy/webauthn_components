@@ -100,7 +100,7 @@ const liveSocket = new LiveSocket("/live", Socket, {
 > The default bundler, `esbuild`, resolves JS files included with the project's Mix dependencies.
 > Thus, we can use `import * as WebauthnHooks from "webauthn_components"`.
 >
-> If your bundler does not resolve these files, you may need to use a more explicit path a la `../../deps/webauthn_components/priv/static/webauthn_hooks.js`, so the example imports that file directly.
+> If your bundler does not resolve these files, you may need to use a more explicit path a la `../../deps/webauthn_components/priv/static/webauthn_hooks.js`.
 
 ## Add `PublicKeyCredential`
 

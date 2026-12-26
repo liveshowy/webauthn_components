@@ -36,7 +36,7 @@ mix deps.get
 mix compile
 ```
 
-Register the package's JavaScript hooks with your `LiveSocket`. They are exported from `priv/static/main.ts`:
+Register the package's JavaScript hooks with your `LiveSocket`. They are exported from `priv/static/webauthn_hooks.js`, the entry point of `import ... from "webauthn_components"`:
 
 - `ClientCapabilitiesHook`
 - `RegistrationHook`

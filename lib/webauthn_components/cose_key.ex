@@ -44,8 +44,8 @@ defmodule WebauthnComponents.CoseKey do
 
   def cast(value) when is_binary(value) do
     case CBOR.decode(value) do
-      {:ok, _decoded_value, ""} -> value
-      {:error, _error} -> :error
+      {:ok, _decoded_value, ""} -> {:ok, value}
+      _other -> :error
     end
   end
 
@@ -68,7 +68,7 @@ defmodule WebauthnComponents.CoseKey do
   def dump(value) when is_binary(value) do
     case CBOR.decode(value) do
       {:ok, _decoded_value, ""} -> {:ok, value}
-      {:error, _error} -> :error
+      _other -> :error
     end
   end
 
