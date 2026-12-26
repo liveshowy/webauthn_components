@@ -10,6 +10,6 @@
     "priv/static/webauthn_hooks.js"
   ],
   "devDependencies": {
-    "prettier": "3.5.3"
+    "prettier": "3.10.3"
   }
 }
